@@ -74,6 +74,12 @@ This repository contains academic coursework and laboratory works completed duri
 - Clustering, principal component analysis, and anomaly detection
 - Multilayer perceptrons, convolutional networks, and transfer learning
 
+### [Applied Machine Learning and Neural Networks](4th_year/AML_NN/README.md)
+- Regression, optimization, and regularization
+- k-nearest neighbors, naive Bayes, decision trees, and ensembles
+- Support vector machines, feature selection, and clustering
+- Model evaluation, calibration, and bootstrap intervals
+
 ---
 
 ## Technologies Used
@@ -159,5 +165,11 @@ This repository contains academic coursework and laboratory works completed duri
 - Кросс-валидация, регуляризация и оценка моделей
 - Кластеризация, метод главных компонент и обнаружение аномалий
 - Многослойные перцептроны, свёрточные сети и перенос обучения
+
+### [Прикладное машинное обучение и нейронные сети](4th_year/AML_NN/README.md)
+- Регрессия, оптимизация и регуляризация
+- Ближайшие соседи, наивный Байес, деревья решений и ансамбли
+- Метод опорных векторов, отбор признаков и кластеризация
+- Оценка моделей, калибровка и bootstrap-интервалы
 
 ---
