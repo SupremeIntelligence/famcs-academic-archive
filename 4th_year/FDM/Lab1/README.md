@@ -4,7 +4,7 @@
 
 **Topic:** Descriptive Statistics\
 **Dataset:** `players.csv`\
-**Implementation:** [OIAD_lab1.ipynb](OIAD_lab1.ipynb)
+**Implementation:** [FDM_lab1.ipynb](FDM_lab1.ipynb)
 
 ---
 
@@ -28,7 +28,7 @@ Select a feature that appears approximately normal. Apply at least two normality
 
 **Тема:** Описательные статистики\
 **Датасет:** `players.csv`\
-**Реализация:** [OIAD_lab1.ipynb](OIAD_lab1.ipynb)
+**Реализация:** [FDM_lab1.ipynb](FDM_lab1.ipynb)
 
 ---
 

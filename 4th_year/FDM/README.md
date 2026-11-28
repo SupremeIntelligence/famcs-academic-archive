@@ -1,4 +1,4 @@
-# FAMCS Fundamentals of Data Mining (OIAD)
+# FAMCS Fundamentals of Data Mining
 
 ## English Version
 
@@ -20,7 +20,7 @@ The course covers exploratory analysis, regression, classification, and text pro
 
 ## Running the Notebooks
 
-With a Python 3.13 virtual environment activated, run these commands from the `OIAD` directory:
+With a Python 3.13 virtual environment activated, run these commands from the `FDM` directory:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -59,7 +59,7 @@ Copy the original course data into a local `datasets/` directory alongside `Lab1
 
 ## Запуск ноутбуков
 
-Активировать виртуальное окружение с Python 3.13 и выполнить команды из каталога `OIAD`:
+Активировать виртуальное окружение с Python 3.13 и выполнить команды из каталога `FDM`:
 
 ```bash
 python -m pip install -r requirements.txt

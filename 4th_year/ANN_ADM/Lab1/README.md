@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 1
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 1
 
 ## English Version
 
@@ -19,7 +19,7 @@
 
 In the synthetic example, Electronics led in total revenue and the average order value was higher for loyalty members.
 
-Open the [notebook](ANN_AIDA_lab1.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab1.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -42,4 +42,4 @@ Open the [notebook](ANN_AIDA_lab1.ipynb) after following the [course setup](../R
 
 На синтетических данных наибольшую выручку дала категория «Электроника». Средний чек был выше у участников программы лояльности.
 
-Открыть [ноутбук](ANN_AIDA_lab1.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab1.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

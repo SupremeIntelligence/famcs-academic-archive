@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 4
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 4
 
 ## English Version
 
@@ -19,7 +19,7 @@
 
 Logistic regression achieved the highest validation AP in the final comparison and reached a test ROC-AUC of 0.832.
 
-Open the [notebook](ANN_AIDA_lab4.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab4.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -42,4 +42,4 @@ Open the [notebook](ANN_AIDA_lab4.ipynb) after following the [course setup](../R
 
 В итоговом сравнении логистическая регрессия показала наибольшую AP на валидации и ROC-AUC 0,832 на тесте.
 
-Открыть [ноутбук](ANN_AIDA_lab4.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab4.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

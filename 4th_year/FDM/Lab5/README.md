@@ -4,7 +4,7 @@
 
 **Topic:** Text Processing\
 **Datasets:** `sms_spam.csv`, `crime_and_punishment.txt`\
-**Implementation:** [OIAD_lab5.ipynb](OIAD_lab5.ipynb)
+**Implementation:** [FDM_lab5.ipynb](FDM_lab5.ipynb)
 
 ---
 
@@ -30,7 +30,7 @@ Use the Russian text of *Crime and Punishment* to build bigram, trigram, and fou
 
 **Тема:** Обработка текста\
 **Датасеты:** `sms_spam.csv`, `crime_and_punishment.txt`\
-**Реализация:** [OIAD_lab5.ipynb](OIAD_lab5.ipynb)
+**Реализация:** [FDM_lab5.ipynb](FDM_lab5.ipynb)
 
 ---
 

@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 7
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 7
 
 ## English Version
 
@@ -19,7 +19,7 @@
 
 On the labeled synthetic data, Isolation Forest reached ROC-AUC of 0.988 and AP of 0.770. The player plots show where Isolation Forest and LOF flag different records.
 
-Open the [notebook](ANN_AIDA_lab7.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab7.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -42,4 +42,4 @@ Open the [notebook](ANN_AIDA_lab7.ipynb) after following the [course setup](../R
 
 На синтетических данных с метками Isolation Forest показал ROC-AUC 0,988 и AP 0,770. На графиках игроков видно, где расходится разметка Isolation Forest и LOF.
 
-Открыть [ноутбук](ANN_AIDA_lab7.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab7.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

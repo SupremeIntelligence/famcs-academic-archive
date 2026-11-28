@@ -62,13 +62,13 @@ This repository contains academic coursework and laboratory works completed duri
 
 ## Year 4
 
-### [Fundamentals of Data Mining (OIAD)](4th_year/OIAD/README.md)
+### [Fundamentals of Data Mining](4th_year/FDM/README.md)
 - Descriptive statistics and distribution analysis
 - Linear and regularized regression
 - Binary classification and model evaluation
 - Text processing and n-gram language models
 
-### [Artificial Neural Networks and Applied Data Mining](4th_year/ANN_AIDA/README.md)
+### [Artificial Neural Networks and Applied Data Mining](4th_year/ANN_ADM/README.md)
 - Data preparation, regression, and classification
 - Cross-validation, regularization, and model evaluation
 - Clustering, principal component analysis, and anomaly detection
@@ -80,7 +80,7 @@ This repository contains academic coursework and laboratory works completed duri
 - Support vector machines, feature selection, and clustering
 - Model evaluation, calibration, and bootstrap intervals
 
-### [Optimization Methods in Machine Learning](4th_year/MOMO/README.md)
+### [Optimization Methods in Machine Learning](4th_year/OMML/README.md)
 - LASSO, support vector machines, and duality
 - Gradient descent, conditioning, and line search
 - Logistic regression and multidimensional scaling
@@ -159,13 +159,13 @@ This repository contains academic coursework and laboratory works completed duri
 
 ## 4 курс
 
-### [Основы интеллектуального анализа данных (ОИАД)](4th_year/OIAD/README.md)
+### [Основы интеллектуального анализа данных](4th_year/FDM/README.md)
 - Описательные статистики и анализ распределений
 - Линейная регрессия и регуляризация
 - Бинарная классификация и оценка моделей
 - Обработка текста и n-граммные языковые модели
 
-### [Искусственные нейронные сети и прикладной интеллектуальный анализ данных](4th_year/ANN_AIDA/README.md)
+### [Искусственные нейронные сети и прикладной интеллектуальный анализ данных](4th_year/ANN_ADM/README.md)
 - Подготовка данных, регрессия и классификация
 - Кросс-валидация, регуляризация и оценка моделей
 - Кластеризация, метод главных компонент и обнаружение аномалий
@@ -177,7 +177,7 @@ This repository contains academic coursework and laboratory works completed duri
 - Метод опорных векторов, отбор признаков и кластеризация
 - Оценка моделей, калибровка и bootstrap-интервалы
 
-### [Методы оптимизации в машинном обучении](4th_year/MOMO/README.md)
+### [Методы оптимизации в машинном обучении](4th_year/OMML/README.md)
 - LASSO, метод опорных векторов и двойственность
 - Градиентный спуск, обусловленность и подбор шага
 - Логистическая регрессия и многомерное шкалирование

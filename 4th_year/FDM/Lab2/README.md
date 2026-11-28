@@ -4,7 +4,7 @@
 
 **Topic:** Simple Linear Regression\
 **Dataset:** `auto-mpg.csv`\
-**Implementation:** [OIAD_lab2.ipynb](OIAD_lab2.ipynb)
+**Implementation:** [FDM_lab2.ipynb](FDM_lab2.ipynb)
 
 ---
 
@@ -28,7 +28,7 @@ Compute MSE, MAE, and $R^2$ on both splits. For each model, plot the fitted rela
 
 **Тема:** Линейная регрессия с одним признаком\
 **Датасет:** `auto-mpg.csv`\
-**Реализация:** [OIAD_lab2.ipynb](OIAD_lab2.ipynb)
+**Реализация:** [FDM_lab2.ipynb](FDM_lab2.ipynb)
 
 ---
 

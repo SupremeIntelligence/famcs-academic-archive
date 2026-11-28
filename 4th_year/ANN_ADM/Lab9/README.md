@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 9
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 9
 
 ## English Version
 
@@ -17,7 +17,7 @@
 
 The baseline CNN reached 94.4% test accuracy in the verification run. The notebook also evaluates the variant without max pooling and the model trained with a frozen feature extractor.
 
-Open the [notebook](ANN_AIDA_lab9.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab9.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -38,4 +38,4 @@ Open the [notebook](ANN_AIDA_lab9.ipynb) after following the [course setup](../R
 
 При проверочном запуске базовая CNN достигла 94,4% точности на тесте. Ноутбук также оценивает вариант без max pooling и модель с замороженной свёрточной частью.
 
-Открыть [ноутбук](ANN_AIDA_lab9.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab9.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

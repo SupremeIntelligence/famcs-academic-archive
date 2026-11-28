@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 2
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 2
 
 ## English Version
 
@@ -18,7 +18,7 @@
 
 The full model reached MAE of €1.83 million, RMSE of €4.49 million, and $R^2$ of 0.678. The model using rating, wages, and age achieved similar scores.
 
-Open the [notebook](ANN_AIDA_lab2.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab2.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -40,4 +40,4 @@ Open the [notebook](ANN_AIDA_lab2.ipynb) after following the [course setup](../R
 
 Для полной модели MAE составила 1,83 млн евро, RMSE — 4,49 млн евро, а $R^2$ — 0,678. Модель на рейтинге, зарплате и возрасте дала близкие результаты.
 
-Открыть [ноутбук](ANN_AIDA_lab2.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab2.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

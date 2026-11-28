@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 3
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 3
 
 ## English Version
 
@@ -19,7 +19,7 @@
 
 Logistic regression reached a test ROC-AUC of 0.832 on Telco. The practical work compares the default threshold with thresholds selected for different error costs and workloads.
 
-Open the [notebook](ANN_AIDA_lab3.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab3.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -42,4 +42,4 @@ Open the [notebook](ANN_AIDA_lab3.ipynb) after following the [course setup](../R
 
 На Telco логистическая регрессия показала ROC-AUC 0,832 на тесте. В практикуме порог по умолчанию сопоставляется с порогами, выбранными при разных затратах на ошибки и ограничениях нагрузки.
 
-Открыть [ноутбук](ANN_AIDA_lab3.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab3.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

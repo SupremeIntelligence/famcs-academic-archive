@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 5
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 5
 
 ## English Version
 
@@ -18,7 +18,7 @@
 
 For player valuation, all four models had cross-validated RMSE close to €4.05 million. Elastic Net had the lowest value, only slightly ahead of ordinary least squares.
 
-Open the [notebook](ANN_AIDA_lab5.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab5.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -40,4 +40,4 @@ Open the [notebook](ANN_AIDA_lab5.ipynb) after following the [course setup](../R
 
 При прогнозе стоимости игроков RMSE кросс-валидации у всех четырёх моделей составила около 4,05 млн евро. Elastic Net показал наименьшее значение с небольшим отрывом от метода наименьших квадратов.
 
-Открыть [ноутбук](ANN_AIDA_lab5.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab5.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

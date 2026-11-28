@@ -4,7 +4,7 @@
 
 **Topic:** Multiple Linear Regression\
 **Dataset:** `players.csv`\
-**Implementation:** [OIAD_lab3.ipynb](OIAD_lab3.ipynb)
+**Implementation:** [FDM_lab3.ipynb](FDM_lab3.ipynb)
 
 ---
 
@@ -32,7 +32,7 @@ Plot the residuals against predictions for the selected Ridge model and draw a n
 
 **Тема:** Многомерная линейная регрессия\
 **Датасет:** `players.csv`\
-**Реализация:** [OIAD_lab3.ipynb](OIAD_lab3.ipynb)
+**Реализация:** [FDM_lab3.ipynb](FDM_lab3.ipynb)
 
 ---
 

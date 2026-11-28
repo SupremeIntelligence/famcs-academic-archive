@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 6
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 6
 
 ## English Version
 
@@ -18,7 +18,7 @@
 
 For the player features, k-means had its highest silhouette score at $k=3$ among the tested values. The first two principal components explained 72.63% of the variance.
 
-Open the [notebook](ANN_AIDA_lab6.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab6.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -40,4 +40,4 @@ Open the [notebook](ANN_AIDA_lab6.ipynb) after following the [course setup](../R
 
 Среди проверенных значений $k$ на признаках игроков максимальный силуэтный коэффициент для k-means получен при $k=3$. Первые две главные компоненты объяснили 72,63% дисперсии.
 
-Открыть [ноутбук](ANN_AIDA_lab6.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab6.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).

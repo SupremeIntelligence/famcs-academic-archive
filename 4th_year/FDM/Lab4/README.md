@@ -4,7 +4,7 @@
 
 **Topic:** Binary Classification with Multiple Features\
 **Dataset:** `student.csv`\
-**Implementation:** [OIAD_lab4.ipynb](OIAD_lab4.ipynb)
+**Implementation:** [FDM_lab4.ipynb](FDM_lab4.ipynb)
 
 ---
 
@@ -32,7 +32,7 @@ For logistic regression, evaluate thresholds from 0.01 to 0.99 using out-of-fold
 
 **Тема:** Многомерная бинарная классификация\
 **Датасет:** `student.csv`\
-**Реализация:** [OIAD_lab4.ipynb](OIAD_lab4.ipynb)
+**Реализация:** [FDM_lab4.ipynb](FDM_lab4.ipynb)
 
 ---
 

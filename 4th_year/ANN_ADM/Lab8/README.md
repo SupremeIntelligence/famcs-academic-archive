@@ -1,4 +1,4 @@
-# FAMCS ANN & AIDA Lab 8
+# FAMCS Artificial Neural Networks and Applied Data Mining Lab 8
 
 ## English Version
 
@@ -17,7 +17,7 @@
 
 On player valuation, the early-stopped MLP reached an RMSE of €1.08 million and $R^2$ of 0.978. Logistic regression had slightly higher AP than the MLP on churn.
 
-Open the [notebook](ANN_AIDA_lab8.ipynb) after following the [course setup](../README.md#running-the-notebooks).
+Open the [notebook](ANN_ADM_lab8.ipynb) after following the [course setup](../README.md#running-the-notebooks).
 
 ---
 
@@ -38,4 +38,4 @@ Open the [notebook](ANN_AIDA_lab8.ipynb) after following the [course setup](../R
 
 При прогнозе стоимости игроков MLP с ранней остановкой показал RMSE 1,08 млн евро и $R^2$ 0,978. В задаче оттока логистическая регрессия дала немного более высокую AP, чем MLP.
 
-Открыть [ноутбук](ANN_AIDA_lab8.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
+Открыть [ноутбук](ANN_ADM_lab8.ipynb) после [подготовки окружения](../README.md#запуск-ноутбуков).
