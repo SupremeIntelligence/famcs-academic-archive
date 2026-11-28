@@ -60,6 +60,16 @@ This repository contains academic coursework and laboratory works completed duri
 
 ---
 
+## Year 4
+
+### [Fundamentals of Data Mining (OIAD)](4th_year/OIAD/README.md)
+- Descriptive statistics and distribution analysis
+- Linear and regularized regression
+- Binary classification and model evaluation
+- Text processing and n-gram language models
+
+---
+
 ## Technologies Used
 
 - C++
@@ -127,5 +137,15 @@ This repository contains academic coursework and laboratory works completed duri
 - Математическая статистика
 - Обработка данных
 - Численные методы
+
+---
+
+## 4 курс
+
+### [Основы интеллектуального анализа данных (ОИАД)](4th_year/OIAD/README.md)
+- Описательные статистики и анализ распределений
+- Линейная регрессия и регуляризация
+- Бинарная классификация и оценка моделей
+- Обработка текста и n-граммные языковые модели
 
 ---
