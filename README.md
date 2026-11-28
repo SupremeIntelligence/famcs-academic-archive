@@ -85,6 +85,10 @@ This repository contains academic coursework and laboratory works completed duri
 - Gradient descent, conditioning, and line search
 - Logistic regression and multidimensional scaling
 
+### [Equations of Mathematical Physics](4th_year/EMP/README.md)
+- Cauchy problems for partial differential equations
+- Symbolic verification and surface plots
+
 ---
 
 ## Technologies Used
@@ -181,5 +185,9 @@ This repository contains academic coursework and laboratory works completed duri
 - LASSO, метод опорных векторов и двойственность
 - Градиентный спуск, обусловленность и подбор шага
 - Логистическая регрессия и многомерное шкалирование
+
+### [Уравнения математической физики](4th_year/EMP/README.md)
+- Задачи Коши для уравнений в частных производных
+- Символьная проверка и графики поверхностей
 
 ---
