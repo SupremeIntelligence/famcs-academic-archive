@@ -80,6 +80,11 @@ This repository contains academic coursework and laboratory works completed duri
 - Support vector machines, feature selection, and clustering
 - Model evaluation, calibration, and bootstrap intervals
 
+### [Optimization Methods in Machine Learning](4th_year/MOMO/README.md)
+- LASSO, support vector machines, and duality
+- Gradient descent, conditioning, and line search
+- Logistic regression and multidimensional scaling
+
 ---
 
 ## Technologies Used
@@ -171,5 +176,10 @@ This repository contains academic coursework and laboratory works completed duri
 - Ближайшие соседи, наивный Байес, деревья решений и ансамбли
 - Метод опорных векторов, отбор признаков и кластеризация
 - Оценка моделей, калибровка и bootstrap-интервалы
+
+### [Методы оптимизации в машинном обучении](4th_year/MOMO/README.md)
+- LASSO, метод опорных векторов и двойственность
+- Градиентный спуск, обусловленность и подбор шага
+- Логистическая регрессия и многомерное шкалирование
 
 ---
