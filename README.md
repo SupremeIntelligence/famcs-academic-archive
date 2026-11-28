@@ -68,6 +68,12 @@ This repository contains academic coursework and laboratory works completed duri
 - Binary classification and model evaluation
 - Text processing and n-gram language models
 
+### [Artificial Neural Networks and Applied Data Mining](4th_year/ANN_AIDA/README.md)
+- Data preparation, regression, and classification
+- Cross-validation, regularization, and model evaluation
+- Clustering, principal component analysis, and anomaly detection
+- Multilayer perceptrons, convolutional networks, and transfer learning
+
 ---
 
 ## Technologies Used
@@ -147,5 +153,11 @@ This repository contains academic coursework and laboratory works completed duri
 - Линейная регрессия и регуляризация
 - Бинарная классификация и оценка моделей
 - Обработка текста и n-граммные языковые модели
+
+### [Искусственные нейронные сети и прикладной интеллектуальный анализ данных](4th_year/ANN_AIDA/README.md)
+- Подготовка данных, регрессия и классификация
+- Кросс-валидация, регуляризация и оценка моделей
+- Кластеризация, метод главных компонент и обнаружение аномалий
+- Многослойные перцептроны, свёрточные сети и перенос обучения
 
 ---
