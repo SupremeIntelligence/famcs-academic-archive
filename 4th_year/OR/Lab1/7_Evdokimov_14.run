@@ -1,0 +1,13 @@
+reset;
+model "7_Evdokimov_14.mod";
+data "7_Evdokimov_14.dat";
+option solver highs;
+solve;
+
+display solve_result, solve_message;
+if solve_result = "solved" then {
+    display x, TotalProfit;
+    printf "\nWood: used / stock (m^3)\n";
+    printf {w in WOODS} "%s: %.6g / %.6g\n", w,
+        sum {p in PRODUCTS} consumption[w,p] * x[p], stock[w];
+}

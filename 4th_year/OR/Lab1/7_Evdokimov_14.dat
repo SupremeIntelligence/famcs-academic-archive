@@ -1,0 +1,15 @@
+set PRODUCTS := table cabinet nightstand;
+set WOODS := first second;
+
+param: profit minimum :=
+    table      12    0
+    cabinet    15  200
+    nightstand  3    0;
+
+param stock :=
+    first  60
+    second 40;
+
+param consumption: table cabinet nightstand :=
+    first          0.15  0.20    0.05
+    second         0.20  0.10    0.00;
