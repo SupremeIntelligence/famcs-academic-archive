@@ -1,0 +1,11 @@
+reset;
+model "7_Evdokimov_7-8_14.mod";
+data "7_Evdokimov_7-8_14.dat";
+
+option solver highs;
+solve;
+if solve_result != "solved" then exit 1;
+
+display share, v, Guarantee.dual;
+printf {j in WEATHER} "Weather %d: %.8f\n", j,
+    sum {i in CROPS} profit[i,j] * share[i];
