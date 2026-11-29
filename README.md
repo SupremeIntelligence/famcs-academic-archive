@@ -89,6 +89,11 @@ This repository contains academic coursework and laboratory works completed duri
 - Cauchy problems for partial differential equations
 - Symbolic verification and surface plots
 
+### [Operations Research](4th_year/OR/README.md)
+- Linear and integer optimization
+- Graph algorithms and dynamic programming
+- Project scheduling, game theory, and goal programming
+
 ---
 
 ## Technologies Used
@@ -189,5 +194,10 @@ This repository contains academic coursework and laboratory works completed duri
 ### [Уравнения математической физики](4th_year/EMP/README.md)
 - Задачи Коши для уравнений в частных производных
 - Символьная проверка и графики поверхностей
+
+### [Исследование операций](4th_year/OR/README.md)
+- Линейная и целочисленная оптимизация
+- Графовые алгоритмы и динамическое программирование
+- Сетевое планирование, теория игр и программирование целей
 
 ---
