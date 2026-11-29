@@ -1,0 +1,44 @@
+reset;
+model "7_Evdokimov_5_14.mod";
+data "7_Evdokimov_5_14.dat";
+option solver highs;
+option presolve_eps 1e-8;
+
+# First minimize cost, then time among equally cheap plans.
+objective TotalCost;
+solve;
+if solve_result != "solved" then exit 1;
+let best_cost := round(TotalCost, 8);
+let cost_limit := best_cost;
+objective ProjectTime;
+solve;
+if solve_result != "solved" then exit 1;
+printf "\nMINIMUM COST (shortest among cost-optimal plans)\n";
+display T, TotalCost;
+printf {k in WORK} "%s duration=%.6f reduction=%.6f\n",
+    k, duration[k], tmax[k]-duration[k];
+printf "T COST\n%.9f %.9f\n", T, TotalCost
+    > "7_Evdokimov_5_14_cost.txt";
+printf {k in WORK} "%s %.9f\n", k, duration[k]
+    >> "7_Evdokimov_5_14_cost.txt";
+close "7_Evdokimov_5_14_cost.txt";
+
+# Find the absolute shortest time, then minimize its cost.
+let cost_limit := 1000000;
+objective ProjectTime;
+solve;
+if solve_result != "solved" then exit 1;
+let fastest := round(T, 8);
+let time_limit := fastest;
+objective TotalCost;
+solve;
+if solve_result != "solved" then exit 1;
+printf "\nMINIMUM COST AT THE SHORTEST POSSIBLE TIME\n";
+display T, TotalCost;
+printf {k in WORK} "%s duration=%.6f reduction=%.6f\n",
+    k, duration[k], tmax[k]-duration[k];
+printf "T COST\n%.9f %.9f\n", T, TotalCost
+    > "7_Evdokimov_5_14_fast.txt";
+printf {k in WORK} "%s %.9f\n", k, duration[k]
+    >> "7_Evdokimov_5_14_fast.txt";
+close "7_Evdokimov_5_14_fast.txt";
