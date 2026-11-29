@@ -1,0 +1,9 @@
+set FOODS := milk beef eggs;
+set VITAMINS := A C D;
+param content: milk beef eggs :=
+ A   1   1  10
+ C 100  10  10
+ D  10 100  10;
+param need := A 1 C 30 D 10;
+param cholesterol := milk 70 beef 50 eggs 120;
+param price := milk 1.5 beef 8 eggs 4;

@@ -1,0 +1,29 @@
+reset;
+model "7_Evdokimov_KR_44.mod";
+data "7_Evdokimov_KR_44.dat";
+option solver highs;
+option presolve_eps 1e-8;
+
+drop KeepVitamins;
+drop KeepCholesterol;
+objective Vitamins;
+solve;
+if solve_result != "solved" then exit 1;
+let best_deficit := Vitamins;
+restore KeepVitamins;
+
+objective Cholesterol;
+solve;
+if solve_result != "solved" then exit 1;
+let best_cholesterol := Cholesterol;
+restore KeepCholesterol;
+
+objective Cost;
+solve;
+if solve_result != "solved" then exit 1;
+display solve_result, Vitamins, Cholesterol, Cost;
+printf "\nFood        portions        grams\n";
+printf {f in FOODS} "%-8s %12.9f %12.6f\n", f, x[f], 500*x[f];
+printf "\nVitamin       actual       minimum\n";
+printf {v in VITAMINS} "%s %18.9f %12.6f\n",
+    v, sum {f in FOODS} content[v,f]*x[f], need[v];
