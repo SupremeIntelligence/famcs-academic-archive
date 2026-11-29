@@ -1,0 +1,30 @@
+reset;
+model "7_Evdokimov_6_14.mod";
+data "7_Evdokimov_6_14.dat";
+
+problem MatchingProblem;
+option solver highs;
+solve;
+if solve_result != "solved" then exit 1;
+printf "\nMAXIMUM MATCHING\n";
+display MatchingSize;
+printf {(i,j) in EDGES: match[i,j] > 0.5} "(%d, %d)\n", i, j;
+
+problem CoverProblem;
+option solver highs;
+solve;
+if solve_result != "solved" then exit 1;
+printf "\nMINIMUM VERTEX COVER\n";
+display CoverSize;
+printf {i in LEFT: cover_left[i] > 0.5} "%d ", i;
+printf {j in RIGHT: cover_right[j] > 0.5} "%d ", j;
+printf "\n";
+
+problem AssignmentProblem;
+option solver highs;
+solve;
+if solve_result != "solved" then exit 1;
+printf "\nMINIMUM COST ASSIGNMENT\n";
+display TotalCost;
+printf {i in WORKERS, j in JOBS: assign[i,j] > 0.5}
+    "Worker %d -> job %d; cost = %g\n", i, j, cost[i,j];
