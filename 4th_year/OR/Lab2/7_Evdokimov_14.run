@@ -1,0 +1,18 @@
+# Лабораторная работа 2. Группа 7, Евдокимов, вариант 14.
+reset;
+model "7_Evdokimov_14.mod";
+data "7_Evdokimov_14.dat";
+option solver highs;
+solve;
+
+display solve_result, solve_message;
+if solve_result = "solved" then {
+    display TotalCost;
+    printf "Purchase cost: %.2f\n",
+        sum {t in MONTHS} price[t] * buy[t];
+    printf "Holding cost: %.2f\n",
+        holding_cost * sum {t in 1..T-1} inventory[t];
+    printf "\nMonth    Demand  Price     Buy  StockEnd\n";
+    printf {t in MONTHS} "%-7s %7.0f %6.2f %7.0f %9.0f\n",
+        month[t], demand[t], price[t], buy[t], inventory[t];
+}

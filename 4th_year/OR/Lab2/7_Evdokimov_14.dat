@@ -1,0 +1,14 @@
+# Лабораторная работа 2. Группа 7, Евдокимов, вариант 14.
+param T := 9;
+param holding_cost := 0.2;
+
+param: month demand price :=
+    1  Sep  1000  20
+    2  Oct   900  20
+    3  Nov   850  20
+    4  Dec   500  21
+    5  Jan   600  21
+    6  Feb  1000  21
+    7  Mar  1000  22
+    8  Apr  1000  22
+    9  May   500  22;
